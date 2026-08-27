@@ -1,0 +1,10 @@
+.nextflow/
+.nextflow.log*
+work/
+results/*
+!results/.gitkeep
+*.pyc
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store

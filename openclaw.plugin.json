@@ -1,0 +1,18 @@
+{
+  "name": "variant-evidence-interpretation-workbench",
+  "version": "0.1.0",
+  "description": "Auditable variant evidence normalization, conflict detection, provenance, and educational interpretation summaries.",
+  "author": "Manus AI",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "variant-evidence-interpretation-workbench",
+      "path": "skills/variant-evidence-interpretation-workbench/SKILL.md",
+      "workflow": true
+    }
+  ],
+  "entrypoints": {
+    "nextflow": "main.nf",
+    "validation": "scripts/validate_evidence.py"
+  }
+}
